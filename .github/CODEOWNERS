@@ -1,5 +1,5 @@
 # Docs changes
-/packages/docs/** @browserbase/gtm
+/packages/docs/** @browserbase/gtm @eryuex
 
 # Runnable docs projects
-/packages/examples/** @browserbase/gtm
+/packages/examples/** @browserbase/gtm @eryuex
